@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Oscura</string>
+    <!-- The **…** span is drawn as an animated redaction bar by RedactedText. -->
+    <string name="app_tagline">Oscura i **dati sensibili** dei tuoi documenti, in locale.</string>
+
+    <!-- Home -->
+    <!-- "100%" is the brand claim, not a formatted quantity. -->
+    <string name="home_offline_badge" tools:ignore="PluralsCandidate">100% offline</string>
+    <string name="home_pick_document">Scegli un documento</string>
+    <string name="home_pick_document_sub">Word, Excel, PowerPoint, PDF, immagini o testo</string>
+    <string name="home_scan_title">Scansiona con la fotocamera</string>
+    <string name="home_scan_sub">Raddrizza, migliora e scegli se oscurare</string>
+    <string name="home_privacy_note">Tutta l\'elaborazione avviene sul tuo dispositivo. Nessun dato lascia il telefono.</string>
+
+    <!-- Modes & preset -->
+    <string name="home_protection_title">Protezione</string>
+    <string name="mode_one_click">One click</string>
+    <string name="mode_custom">Personalizzata</string>
+    <string name="home_oneclick_caption">Un tocco e via: rimuove le categorie del preset.</string>
+    <string name="home_custom_caption">Scegli cosa rimuovere per questo documento.</string>
+    <string name="action_all">Tutto</string>
+    <string name="action_none">Niente</string>
+    <string name="home_empty_selection">Seleziona almeno una categoria o aggiungi una parola da oscurare.</string>
+
+    <!-- Custom terms -->
+    <string name="home_terms_title">Oscura sempre</string>
+    <string name="home_terms_caption">Parole o frasi rimosse in ogni documento: il tuo nome, l\'azienda, un soprannome.</string>
+    <string name="home_terms_hint">Aggiungi parola o frase…</string>
+    <string name="home_terms_add_cd">Aggiungi termine</string>
+    <string name="home_terms_remove_cd">Rimuovi %1$s</string>
+
+    <!-- Categories -->
+    <string name="cat_name">Nomi e cognomi</string>
+    <string name="cat_name_desc">Anche in firme e intestazioni, in tutto il documento</string>
+    <string name="cat_fiscal_code">Codice fiscale e P. IVA</string>
+    <string name="cat_fiscal_code_desc">Verificati col codice di controllo, anche da scansioni</string>
+    <string name="cat_birthdate">Date di nascita</string>
+    <string name="cat_birthdate_desc">Riconosciute dal contesto («nato il…»)</string>
+    <string name="cat_address">Indirizzi e luoghi</string>
+    <string name="cat_address_desc">Vie e civici, CAP con comune, residenza e luogo di nascita</string>
+    <string name="cat_email">Email</string>
+    <string name="cat_email_desc">Indirizzi di posta elettronica</string>
+    <string name="cat_phone">Numeri di telefono</string>
+    <string name="cat_phone_desc">Fissi e cellulari, anche con prefisso internazionale</string>
+    <string name="cat_financial">IBAN e carte</string>
+    <string name="cat_financial_desc">IBAN, carte di pagamento, BIC — con verifica checksum</string>
+    <string name="cat_document">Documenti e targhe</string>
+    <string name="cat_document_desc">CIE, passaporto, patente, tessera sanitaria, targhe</string>
+    <string name="cat_custom">Parole personalizzate</string>
+    <string name="cat_custom_desc">I termini che hai scelto di oscurare sempre</string>
+
+    <!-- Scanner -->
+    <string name="scan_review_title">Ritaglia e migliora</string>
+    <string name="scan_page_counter">Pagina %1$d di %2$d</string>
+    <string name="scan_rotate_cd">Ruota pagina</string>
+    <string name="scan_delete_page_cd">Elimina pagina</string>
+    <string name="scan_add_page">Aggiungi pagina dalla fotocamera</string>
+    <string name="scan_add_gallery">Aggiungi pagina dalla galleria</string>
+    <string name="scan_format_label">Esporta come</string>
+    <!-- File format names, not translatable. -->
+    <string name="scan_format_jpg" translatable="false">JPG</string>
+    <string name="scan_format_pdf" translatable="false">PDF</string>
+    <string name="scan_show_result_cd">Mostra il risultato</string>
+    <string name="scan_show_crop_cd">Torna al ritaglio</string>
+    <string name="scan_filter_original">Originale</string>
+    <string name="scan_filter_document">Documento</string>
+    <string name="scan_filter_mono">B/N</string>
+    <string name="scan_redact">Oscura documento</string>
+    <string name="scan_keep">Salva senza oscurare</string>
+    <string name="scan_discard_title">Scartare la scansione?</string>
+    <string name="scan_discard_message">Le pagine acquisite andranno perse.</string>
+    <string name="action_discard">Scarta</string>
+    <string name="action_cancel">Annulla</string>
+
+    <!-- Processing -->
+    <string name="stage_reading">Lettura del documento</string>
+    <string name="stage_detecting">Rilevamento dei dati sensibili</string>
+    <string name="stage_redacting">Oscuramento irreversibile</string>
+    <string name="stage_writing">Creazione del file protetto</string>
+    <string name="processing_step_cd">Fase %1$d di %2$d: %3$s</string>
+
+    <!-- Result -->
+    <string name="result_title">Documento protetto</string>
+    <string name="result_title_plain">Documento pronto</string>
+    <string name="result_not_redacted">Salvato senza oscuramento: contiene ancora i dati originali.</string>
+    <string name="result_nothing_found">Nessun dato sensibile rilevato.</string>
+    <string name="result_total_caption">elementi oscurati</string>
+    <string name="result_categories_title">Dettaglio per categoria</string>
+    <string name="result_save">Salva</string>
+    <string name="result_share">Condividi</string>
+    <string name="result_new">Nuovo documento</string>
+    <string name="result_saved">File salvato.</string>
+    <string name="result_preview_cd">Anteprima del documento oscurato</string>
+
+    <!-- Errors -->
+    <string name="error_title">Qualcosa è andato storto</string>
+    <string name="error_unsupported">Formato non supportato.</string>
+    <string name="error_read_failed">Impossibile leggere il file.</string>
+    <string name="error_pdf_protected">Il PDF è protetto da password: rimuovi la protezione e riprova.</string>
+    <string name="error_generic">Elaborazione non riuscita. Riprova.</string>
+    <string name="error_hint">Il documento originale non è stato toccato.</string>
+    <string name="action_retry">Riprova</string>
+
+    <!-- Share / save -->
+    <string name="share_chooser">Condividi documento oscurato</string>
+    <string name="suffix_redacted">_oscurato</string>
+</resources>

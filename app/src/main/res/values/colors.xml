@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window background before Compose draws; overridden in values-night. -->
+    <color name="brand_surface">#FAF9F4</color>
+    <!-- Deep petrol ink behind the launcher mark. -->
+    <color name="ic_launcher_background">#0E3F44</color>
+</resources>

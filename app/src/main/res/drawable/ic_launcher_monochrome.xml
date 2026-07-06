@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon silhouette: the redaction glyph alone, tinted by the system. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41.5,36 L66.5,36 A3.5,3.5 0 0 1 66.5,43 L41.5,43 A3.5,3.5 0 0 1 41.5,36 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41.5,50 L58.5,50 A3.5,3.5 0 0 1 58.5,57 L41.5,57 A3.5,3.5 0 0 1 41.5,50 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41.5,64 L62.5,64 A3.5,3.5 0 0 1 62.5,71 L41.5,71 A3.5,3.5 0 0 1 41.5,64 Z" />
+</vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the dark theme surface so cold starts never flash white. -->
+    <color name="brand_surface">#101413</color>
+</resources>

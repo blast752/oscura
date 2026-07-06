@@ -1,0 +1,15 @@
+# Normalise line endings: LF in the repository, native on checkout where it matters.
+* text=auto eol=lf
+
+# Windows scripts keep CRLF.
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets.
+*.ttf binary
+*.otf binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.jar binary
+*.jks binary

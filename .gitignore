@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration & IDE state
+local.properties
+.idea/
+*.iml
+.kotlin/
+
+# Release signing — never in version control
+keystore.properties
+*.jks
+*.keystore
+
+# OS / tooling leftovers
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+.claude/
