@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Temp captures and redacted outputs live in the app cache, shared via FileProvider. -->
+    <cache-path
+        name="captures"
+        path="captures/" />
+    <cache-path
+        name="outputs"
+        path="outputs/" />
+</paths>

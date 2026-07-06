@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The brand mark: a sheet of paper with its sensitive lines already inked out. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Paper sheet -->
+    <path
+        android:fillColor="#F5F4EB"
+        android:pathData="M43,30 h22 a7,7 0 0 1 7,7 v34 a7,7 0 0 1 -7,7 h-22 a7,7 0 0 1 -7,-7 v-34 a7,7 0 0 1 7,-7 z" />
+
+    <!-- Plain text lines -->
+    <path
+        android:fillColor="#C2C7C0"
+        android:pathData="M44,37 L58,37 A2,2 0 0 1 58,41 L44,41 A2,2 0 0 1 44,37 Z" />
+    <path
+        android:fillColor="#C2C7C0"
+        android:pathData="M44,58 L62,58 A2,2 0 0 1 62,62 L44,62 A2,2 0 0 1 44,58 Z" />
+
+    <!-- Redaction bars -->
+    <path
+        android:fillColor="#12181A"
+        android:pathData="M45.5,46 L62.5,46 A3.5,3.5 0 0 1 62.5,53 L45.5,53 A3.5,3.5 0 0 1 45.5,46 Z" />
+    <path
+        android:fillColor="#12181A"
+        android:pathData="M45,67 L54,67 A3,3 0 0 1 54,73 L45,73 A3,3 0 0 1 45,67 Z" />
+</vector>

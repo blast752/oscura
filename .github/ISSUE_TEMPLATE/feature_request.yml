@@ -1,0 +1,23 @@
+name: Feature request
+description: A new detection category, format, or capability.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What can't you do today?
+      placeholder: "I need to redact German Steuer-IDs / .odt files / …"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: If it's a new PII category, include the format rules and, ideally, the checksum algorithm.
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints check
+      options:
+        - label: This works fully on-device (no network, no cloud API).
+          required: true

@@ -1,0 +1,47 @@
+name: Bug report
+description: Something broke, or detection missed / over-matched.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach real personal data.** Rebuild the problem with synthetic
+        values (e.g. the classic `RSSMRA80A01H501U`, `Mario Rossi`, test IBANs).
+        If redacted output leaks original data, use private security reporting
+        instead of a public issue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Missed detection (false negative)
+        - Wrong redaction (false positive)
+        - Crash / error
+        - Scanner (crop, filters, PDF)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Document format
+      placeholder: ".docx / .xlsx / .pptx / PDF / image / camera scan / .txt"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Synthetic input text (or a minimal file), the categories enabled, and what happened.
+      placeholder: |
+        Input: "Il sig. Mario Rossi, CF RSSMRA80A01H501U…"
+        Enabled: names, fiscal codes
+        Expected: both redacted
+        Got: fiscal code survived
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android version
+      placeholder: "Pixel 8, Android 16 / app v1.0.0"
