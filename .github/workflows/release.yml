@@ -41,8 +41,11 @@ jobs:
       - name: Assemble release
         run: ./gradlew :app:assembleRelease
 
+      - name: Name the APK after the tag
+        run: cp app/build/outputs/apk/release/app-release*.apk "oscura-${GITHUB_REF_NAME#v}.apk"
+
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
         with:
-          files: app/build/outputs/apk/release/*.apk
+          files: oscura-*.apk
           generate_release_notes: true
